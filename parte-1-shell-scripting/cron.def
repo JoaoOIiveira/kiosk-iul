@@ -1,0 +1,18 @@
+###############################################################################
+## ISCTE-IUL: Trabalho prático de Sistemas Operativos 2022/2023
+##
+## Aluno: Nº: 111568      Nome: Joao Oliveira
+## Nome do Módulo: cron.def
+## Descrição/Explicação do Módulo:
+##  
+##
+##
+## Explicação de quais os comandos a usar para configurar o seu sistema Linux
+## usando este ficheiro:
+##  os scripts cron.def sao utilizados da seguinte forma:
+##  [minuto] [hora] [dia do mes] [mes] [dia da semana] [comando]
+##  desta forma ao usar 17 9 * * 4 ./refill.sh estou a dizer ao ficheiro para executar
+##  o script refill as 9h17min de quinta feira (sendo segunda equivalente a 1 e sexta a 5).
+##
+###############################################################################
+17 9 * * 4 /home/a111568/parte-1/refill.sh
